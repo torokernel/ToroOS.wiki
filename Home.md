@@ -1,1 +1,1 @@
-# Bienvenidos a ToroOS Wiki!
+# Welcome to ToroOS Wiki!
